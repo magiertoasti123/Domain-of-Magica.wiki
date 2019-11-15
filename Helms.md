@@ -4,7 +4,7 @@
 This helm was made out of bones of The Bloodbrother to provide his strength to the wearer.
 
 * Tier: <font color="red">Status: **Untiered**</font>
-* MP Cost:105
+* MP Cost: 105
 * Duration: 6,5 seconds Berserk, 6 seconds Berserk, 5 seconds ArmorBroken in a Range of 5,5 tiles
 * Cooldown: 6 seconds
 * Stat Bonus: +8 DEF, +6 DEX, 60 HP
