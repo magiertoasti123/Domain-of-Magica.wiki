@@ -1,3 +1,4 @@
 **Welcome to the Domain-of-Magica wiki!**
 
-[![Alt Description](mini-img-url)](big-img-url)
+[![Equipment](mini-img-url)](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Items)
+
