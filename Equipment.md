@@ -32,3 +32,7 @@
 
 ### **Rings:**
 [![Equipment](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Ring/7KtOuJW.png)](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Rings) 
+
+
+###  **consumables**
+[![Crates](https://github.com/magiertoasti123/DatabaseDom/blob/master/consumables/Crates/CrateShape.png)](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Crates) 
