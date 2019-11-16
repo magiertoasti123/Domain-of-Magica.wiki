@@ -1,6 +1,6 @@
   * [Home](https://github.com/magiertoasti123/Domain-of-Magica/wiki)
   * [Equipment](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Equipment)
-  * [Enemys](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Enemys)
+  * [Enemies](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Enemys)
      * [The Bloodbrother](https://github.com/magiertoasti123/Domain-of-Magica/wiki/The-Bloodbrother)
 
 
