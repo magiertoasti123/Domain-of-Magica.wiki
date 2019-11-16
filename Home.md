@@ -8,7 +8,17 @@ Domain-of-Magica is a massively co-op action RPG that drops you into the thick o
 
 **New Content:**
 
+![](https://github.com/magiertoasti123/DatabaseDom/blob/master/consumables/Unlockers/Char%20Slot%20Unlocker.png)
+![](https://github.com/magiertoasti123/DatabaseDom/blob/master/consumables/Unlockers/Vault%20Chest%20Unlocker.png)
 
+**Equipment**
+There is plenty of loot to collect in the Realm, and plenty of monsters to take it from. Items from the Realm are grouped into tiers. The number in the left column indicates what tier the weapon is.
+
+If the item has “UT” in that column, then it is an untiered item (mostly untradeable) that is only dropped by certain foes and not found in groups among the tiers. The item with “L” in that column indicates that the item is of limited availability, and does not drop from any creature under regular circumstances. “ST” indicates that an item belongs to a special themed set.
+
+Certain monsters have “tier group drops”, where one random item of that tier has a chance to drop. Several drop locations for these grouped drops are listed on the below main categories’ pages. Additional drop locations can be found in the specific item’s page.
+
+For a list of attributes given to certain weapons/abilities go to Weapon Attributes
   * [Equipment](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Equipment)
 
 
