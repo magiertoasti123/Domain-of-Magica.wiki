@@ -12,4 +12,6 @@
 
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Potions/Potion%20of%20Defense.png)
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Potions/Potion%20of%20Vitality.png)
+![](https://github.com/magiertoasti123/DatabaseDom/blob/master/blood_helm.png)
+
 
