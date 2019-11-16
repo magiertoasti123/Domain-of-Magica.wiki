@@ -9,7 +9,7 @@ This helm was made out of bones of The Bloodbrother to provide his strength to t
 * Cooldown: 6 seconds
 * Stat Bonus: +8 DEF, +6 DEX, 60 HP
 * Fame Bonus: 6%
-* Drops frome: [The Bloodbrother](http://someurl)
+* Drops frome: [The Bloodbrother](https://github.com/magiertoasti123/Domain-of-Magica/wiki/The-Bloodbrother)
 
 ## **Gladiator's Helmet**
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Gladiator's%20Helmet.png)
