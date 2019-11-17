@@ -28,3 +28,9 @@ Bow of Pumpkin King
 
 ### Enemys:
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Halloween%20Update/Enemy/pump1.gif)
+
+Located: Halloween time 
+
+![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Halloween%20Update/Portal.gif)
+
+
