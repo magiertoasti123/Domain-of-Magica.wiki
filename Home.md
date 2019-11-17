@@ -2,7 +2,7 @@
 
 Domain-of-Magica is a massively co-op action RPG that drops you into the thick of the fight in a world overwhelmed by monsters. The game features online co-op gameplay in a huge “live world”, thousands of enemies, real-time action combat, leveling, loot, equipment and magic. There are no downloads, installs or patches required. Load the game page, register, pick a class, and go!
 
-
+**[Halloween Update](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Halloween-Update)**
 
 **Current game version [1.1.X2](https://github.com/magiertoasti123/Domain-of-Magica/wiki/1.1.X2)**
 
