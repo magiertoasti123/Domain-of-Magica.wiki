@@ -1,1 +1,30 @@
-Placeholder
+![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Halloween%20Update/hupd.png)
+
+### Items:
+
+![](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Daggers)
+
+**[Halloween Orb](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Orbs)**
+
+**[Pumpkin Trap](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Trap)**
+
+**[Pumpkin Hide Armor](https://github.com/magiertoasti123/DatabaseDom/blob/master/Halloween%20Update/hupd.png)**
+
+[](https://github.com/magiertoasti123/DatabaseDom/blob/master/Halloween%20Update/Items/skull.png)
+
+![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Halloween%20Update/Items/Staff.png)
+
+Staff of Peril
+
+![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Halloween%20Update/Items/wand.png)
+
+Wand of Halloween Madness
+
+![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Halloween%20Update/Items/Bow.png)
+
+Bow of Pumpkin King
+
+
+
+### Enemys:
+![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Halloween%20Update/Enemy/pump1.gif)
