@@ -5,7 +5,7 @@
 
 **This Update comes with:**
 * New Dungeon - Halloween Time
-* New Realm Quest - Living Scarecrow
+* 3 New Bosses - The Pumpkin King, Real Living Scarecrow and Living Scarecrow
 * Tons of new Items
 
 
