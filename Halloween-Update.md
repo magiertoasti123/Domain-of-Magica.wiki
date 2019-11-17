@@ -1,6 +1,16 @@
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Halloween%20Update/hupd.png)
 
-### Items:
+**This update was released for Halloween on 31st October 2019, the update came out along with Public Testing that was 2 weeks long.**
+
+
+**This Update comes with:**
+* New Dungeon - Halloween Time
+* New Realm Quest - Living Scarecrow
+* Tons of new Items
+
+
+
+* ### Items:
 
 ![](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Daggers)
 
