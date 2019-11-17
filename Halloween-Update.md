@@ -43,38 +43,35 @@ This boss was the last boss of this dungeon, it dropped all the Halloween Items 
 
 * ### Drops of Interest:
 
-For all item stats click this:
 
-**[Halloween Items](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Halloween-Items)**
-
-**Pumpkin King's Head**
+**[Pumpkin King's Head](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Halloween-Items)**
 
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Halloween%20Update/Items/Pumpkin%20Skull.png)
 
-**Staff of Peril**
+**[Staff of Peril](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Halloween-Items)**
 
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Halloween%20Update/Items/Pumpkin%20Staff.png)
 
-**Wand of Halloween Madness**
+**[Wand of Halloween Madness](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Halloween-Items)**
 
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Halloween%20Update/Items/Pumpkin%20Wand.png)
 
-**Bow of Pumpkin King**
+**[Bow of Pumpkin King](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Halloween-Items)**
 
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Halloween%20Update/Items/Pumpkin%20Bow.png)
 
-**Pumpkin Hide Armor**
+**[Pumpkin Hide Armor](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Halloween-Items)**
 
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Halloween%20Update/Items/Pumpkin%20Armor.png)
 
-**Dagger of Spooks**
+**[Dagger of Spooks](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Halloween-Items)**
 
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Halloween%20Update/Items/Pumpkin%20Dagger.png)
 
-**Halloween Orb**
+**[Halloween Orb](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Halloween-Items)**
 
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Halloween%20Update/Items/Pumpkin%20Orb.png)
 
-**Pumpkin Trap**
+**[Pumpkin Trap](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Halloween-Items)**
 
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Halloween%20Update/Items/Pumpkin%20Trap.png)
