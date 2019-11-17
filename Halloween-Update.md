@@ -43,6 +43,8 @@ This boss was the last boss of this dungeon, it dropped all the Halloween Items 
 
 * ### Drops of Interest:
 
+![Halloween Items](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Halloween-Items)
+
 **Pumpkin King's Head**
 
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Halloween%20Update/Items/Pumpkin%20Skull.png)
