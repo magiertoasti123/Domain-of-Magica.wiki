@@ -11,6 +11,11 @@ Domain-of-Magica is a massively co-op action RPG that drops you into the thick o
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/consumables/Unlockers/Char%20Slot%20Unlocker.png)
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/consumables/Unlockers/Vault%20Chest%20Unlocker.png)
 
+**New Class:**
+
+[![CLASS](https://github.com/magiertoasti123/DatabaseDom/blob/master/Classes/tribesman_outlined.png)](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Tribesman) 
+
+
 **[Equipment](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Equipment)**
 There is plenty of loot to collect in the Realm, and plenty of monsters to take it from. Items from the Realm are grouped into tiers. The number in the left column indicates what tier the weapon is.
 
