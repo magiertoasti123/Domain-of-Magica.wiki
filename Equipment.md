@@ -14,6 +14,7 @@
 [![Equipment](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/quivershape.png)](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Quiver) 
 [![Equipment](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/starshape.png)](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Star)
 [![Equipment](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/trapshape.png)](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Trap)
+[![Equipment](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/maskshape.png)](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Masks)
 
 
 [![Equipment](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/orbshape.png)](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Orbs) 
