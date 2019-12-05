@@ -1,7 +1,17 @@
+# 
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Classes/tribesman_outlined.png)
 
-The Tribesman is one of the oldest species in the realm, they guard it killing enemies with the powers of their masks.
+_**The Tribesman is one of the oldest species in the realm, they guard it killing enemies with the powers of their masks.**_
 
+_**Tribesman is one of the 15 player classes.**_
+# 
+## Equipment slots and starting gear
+
+### Dagger: Steel Dagger
+### Mask: Mask of Focus"
+### Leather Armor: none
+### Ring: none
+##
 
  | Stats        | Base           | Max  |
  | ------------- |:-------------:| -----:|
@@ -13,3 +23,4 @@ The Tribesman is one of the oldest species in the realm, they guard it killing e
  | SPD      | 10      |   45|
  | HP | 100      |    670 |
  | MP      | 100 | 252|
+#
