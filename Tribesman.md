@@ -8,7 +8,7 @@ _**Tribesman is one of the 15 player classes.**_
 ## Equipment slots and starting gear
 
 ### Dagger: Steel Dagger
-### Mask: Mask of Focus"
+### **[Mask](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Masks): Mask of Focus**
 ### Leather Armor: none
 ### Ring: none
 ##
