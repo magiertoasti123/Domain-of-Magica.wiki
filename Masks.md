@@ -1,120 +1,101 @@
+## **Mask of Focus**
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Masks/T0.png)
 
-### Mask of Focus
 This mask will unleash the hidden powers of the Tribesman.
 
-* Tier: t0
+* Tier: **T0**
 
-* **effects while beast time:**
-
-* +2 Attack
-
-* +5 Speed
+* **On Use:**
++2 Attack,
++5 Speed
 
 * MP Cost: 60
-#
+
+
+## **Mask of Power**
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Masks/T1.png)
 
-### Mask of Power
-There are still many layers to pass. You just need a little help.
+This mask will unleash the hidden powers of the Tribesman.
 
-* Tier: t1
+* Tier: **T1**
 
-* **effects while beast time:**
-
-* +2 Attack
-
-* +3 Dexterity
-
-* +5 Speed
-
+* **On Use:**
++2 Attack,
++3 Dexterity,
++5 Speed
 * MP Cost: 65
-#
+
+
+## **Mask of Secrets**
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Masks/T2.png)
 
-### Mask of Secrets
 Looks like the Tribesman has still got many secrets to reveal.
 
-* Tier: t2
+* Tier: **T2**
 
-* **effects while beast time:**
-
-* +3 Attack
-
-* +4 Dexterity
-
-* +5 Speed
-
+* **On Use:**
++3 Attack,
++4 Dexterity,
++5 Speed
 * MP Cost: 75
-#
+
+
+## **Greater Mask**
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Masks/T3.png)
 
-### Greater Mask
 Once you pass through the door to the Core of the Tribesman, you cannot go back.
 
-Tier: t3
+* Tier: **T3**
 
-**effects while beast time:**
-
-+6 Attack
-
-+4 Dexterity
-
+* **On Use:**
++6 Attack,
++4 Dexterity,
 +5 Speed
+* MP Cost: 90
 
-MP Cost: 90
-#
+
+## **Mask of Darkness**
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Masks/T4.png)
 
-### Mask of Darkness
 The power of the Tribesman is slowly turning into the dark side.
 
-Tier: t4
+* Tier: **T4**
 
-**effects while beast time:**
-
-+7 Attack
-
-+7 Dexterity
-
+* **On Use:**
++7 Attack,
++7 Dexterity,
 +5 Speed
+* MP Cost: 105
 
-MP Cost: 105
-#
+
+## **Demons' Mask**
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Masks/T5.png)
 
-### Demons' Mask
 Not long until the Tribesman has fulfilled its mission in this world.
 
-Tier: t5
+* Tier: **T5**
 
-**effects while beast time:**
-
-+5 Attack
-
-+8 Dexterity
-
+* **On Use:**
++5 Attack,
++8 Dexterity,
 +10 Speed
+* MP Cost: 110
 
-MP Cost: 110
-#
+
+## **Mask of the Gods**
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Masks/T6.png)
 
-### Mask of the Gods
 With the power of this mask, there is no one that can stand in the path of the Tribesman.
 
-Tier: t6
+* Tier: **T6**
 
-**effects while beast time:
-
-+10 Attack
-
-+11 Dexterity
-
+* **On Use:**
++10 Attack,
++11 Dexterity,
 +10 Speed
+* MP Cost: 120
 
-MP Cost: 120
-#
+
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Masks/1.png)
 ### Mask of Demons
 
