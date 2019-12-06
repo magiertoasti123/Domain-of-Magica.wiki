@@ -2,6 +2,9 @@
 
 This mask will unleash the hidden powers of the Tribesman.
 ### Mask of Focus
+
+**Tier: t0**
+
 **effects while beast time:**
 
 **+2 Attack**
@@ -14,6 +17,9 @@ This mask will unleash the hidden powers of the Tribesman.
 
 There are still many layers to pass. You just need a little help.
 ### Mask of Power
+
+**Tier: t1**
+
 **effects while beast time:**
 
 **+2 Attack**
@@ -28,6 +34,9 @@ There are still many layers to pass. You just need a little help.
 
 Looks like the Tribesman has still got many secrets to reveal.
 ### Mask of Secrets
+
+**Tier: t2**
+
 **effects while beast time:**
 
 **+3 Attack**
@@ -42,6 +51,9 @@ Looks like the Tribesman has still got many secrets to reveal.
 
 Once you pass through the door to the Core of the Tribesman, you cannot go back.
 ### Greater Mask
+
+**Tier: t3**
+
 **effects while beast time:**
 
 **+6 Attack**
@@ -56,6 +68,8 @@ Once you pass through the door to the Core of the Tribesman, you cannot go back.
 
 The power of the Tribesman is slowly turning into the dark side.
 ### Mask of Darkness
+
+**Tier: t4**
 
 **effects while beast time:**
 
@@ -72,6 +86,8 @@ The power of the Tribesman is slowly turning into the dark side.
 Not long until the Tribesman has fulfilled its mission in this world.
 ### Demons' Mask
 
+**Tier: t5**
+
 **effects while beast time:**
 
 **+5 Attack**
@@ -87,6 +103,8 @@ Not long until the Tribesman has fulfilled its mission in this world.
 With the power of this mask, there is no one that can stand in the path of the Tribesman.
 ### Mask of the Gods
 
+**Tier: t6**
+
 **effects while beast time:**
 
 **+10 Attack**
@@ -99,48 +117,57 @@ With the power of this mask, there is no one that can stand in the path of the T
 #
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Masks/1.png)
 ### Mask of Demons
-LG
+
+**Tier: LG**
+
 Beast Time:
 MP Cost:
 #
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Masks/2.png)
 ### Mask of Royalty
-LG
+**Tier: LG**
+
 Beast Time:
 MP Cost:
 #
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Masks/3.png)
 ### Hunter's Mask
-UT
+**Tier: Untiered**
+
 Beast Time:
 MP Cost:
 #
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Masks/4.png)
 ### Burning Wood mask
-UT
+**Tier: Untiered**
+
 Beast Time:
 MP Cost:
 #
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Masks/5.png)
 ### Mask of Oryx
-LG
+**Tier: LG**
+
 Beast Time:
 MP Cost:
 #
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Masks/6.png)
 ### Ghost's Mask
-UT
+**Tier: Untiered**
+
 Beast Time:
 MP Cost:
 #
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Masks/7.png)
 ### Puppet Mask
-LG
+**Tier: LG**
+
 Beast Time:
 MP Cost:
 #
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Masks/8.png)
 ### Mask of Shadows
-UT
+**Tier: Untiered**
+
 Beast Time:
 MP Cost:
