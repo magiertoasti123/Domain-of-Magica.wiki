@@ -12,7 +12,7 @@ Tier: t0
 +5 Speed
 
 MP Cost: 60
-
+#
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Masks/T1.png)
 
 ### Mask of Power
