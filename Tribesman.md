@@ -1,16 +1,20 @@
 # 
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Classes/tribesman_outlined.png)
 
-_**The Tribesman is one of the oldest species in the realm, they guard it killing enemies with the powers of their masks.**_
+**The Tribesman is one of the oldest species in the realm, they guard it killing enemies with the powers of their masks.**
 
-_**Tribesman is one of the 15 player classes.**_
+Tribesman is one of the 15 player classes.
+
 # 
 ## Equipment slots and starting gear
 
-### Dagger: Steel Dagger
-### **[Mask](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Masks): Mask of Focus**
-### Leather Armor: none
-### Ring: none
+[![Equipment](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Weapons/Dagger.png)](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Daggers) **: Steel Dagger**
+
+[![Equipment](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/maskshape.png)](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Masks)**: Mask of Focus**
+
+[![Equipment](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Armor/leather.png)](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Leather-Armors) **: none**
+
+[![Equipment](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Ring/7KtOuJW.png)](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Rings) **: none**
 ##
 
  | Stats        | Base           | Max  |
