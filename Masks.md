@@ -3,49 +3,49 @@
 ### Mask of Focus
 This mask will unleash the hidden powers of the Tribesman.
 
-Tier: t0
+* Tier: t0
 
-**effects while beast time:**
+* **effects while beast time:**
 
-+2 Attack
+* +2 Attack
 
-+5 Speed
+* +5 Speed
 
-MP Cost: 60
+* MP Cost: 60
 #
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Masks/T1.png)
 
 ### Mask of Power
 There are still many layers to pass. You just need a little help.
 
-Tier: t1
+* Tier: t1
 
-**effects while beast time:**
+* **effects while beast time:**
 
-+2 Attack
+* +2 Attack
 
-+3 Dexterity
+* +3 Dexterity
 
-+5 Speed
+* +5 Speed
 
-MP Cost: 65
+* MP Cost: 65
 #
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Masks/T2.png)
 
 ### Mask of Secrets
 Looks like the Tribesman has still got many secrets to reveal.
 
-Tier: t2
+* Tier: t2
 
-**effects while beast time:**
+* **effects while beast time:**
 
-+3 Attack
+* +3 Attack
 
-+4 Dexterity
+* +4 Dexterity
 
-+5 Speed
+* +5 Speed
 
-MP Cost: 75
+* MP Cost: 75
 #
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Masks/T3.png)
 
