@@ -120,54 +120,68 @@ With the power of this mask, there is no one that can stand in the path of the T
 
 **Tier: LG**
 
-Beast Time:
-MP Cost:
+**effects while beast time:**
+
+**MP Cost: **
+
 #
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Masks/2.png)
 ### Mask of Royalty
 **Tier: LG**
 
-Beast Time:
-MP Cost:
+**effects while beast time:**
+
+**MP Cost: **
+
 #
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Masks/3.png)
 ### Hunter's Mask
 **Tier: Untiered**
 
-Beast Time:
-MP Cost:
+**effects while beast time:**
+
+**MP Cost: **
+
 #
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Masks/4.png)
 ### Burning Wood mask
 **Tier: Untiered**
 
-Beast Time:
-MP Cost:
+**effects while beast time:**
+
+**MP Cost: **
+
 #
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Masks/5.png)
 ### Mask of Oryx
 **Tier: LG**
 
-Beast Time:
-MP Cost:
+**effects while beast time:**
+
+**MP Cost: **
+
 #
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Masks/6.png)
 ### Ghost's Mask
 **Tier: Untiered**
 
-Beast Time:
-MP Cost:
+**effects while beast time:**
+
+**MP Cost: **
 #
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Masks/7.png)
 ### Puppet Mask
 **Tier: LG**
 
-Beast Time:
-MP Cost:
+**effects while beast time:**
+
+**MP Cost: **
+
 #
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Masks/8.png)
 ### Mask of Shadows
 **Tier: Untiered**
 
-Beast Time:
-MP Cost:
+**effects while beast time:**
+
+**MP Cost: **
