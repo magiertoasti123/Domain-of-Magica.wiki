@@ -14,35 +14,88 @@ This mask will unleash the hidden powers of the Tribesman.
 
 There are still many layers to pass. You just need a little help.
 ### Mask of Power
-effects while beast time:
-+2 Attack
-+3 Dexterity
-MP Cost:
+**effects while beast time:**
+
+**+2 Attack**
+
+**+3 Dexterity**
+
+**+5 Speed**
+
+**MP Cost: 65**
 #
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Masks/T2.png)
+
+Looks like the Tribesman has still got many secrets to reveal.
 ### Mask of Secrets
-effects while beast time:
-MP Cost:
+**effects while beast time:**
+
+**+3 Attack**
+
+**+4 Dexterity**
+
+**+5 Speed**
+
+**MP Cost: 75**
 #
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Masks/T3.png)
-### Greater Mask
 
-effects while beast time:
-MP Cost:
+Once you pass through the door to the Core of the Tribesman, you cannot go back.
+### Greater Mask
+**effects while beast time:**
+
+**+6 Attack**
+
+**+4 Dexterity**
+
+**+5 Speed**
+
+**MP Cost: 90**
 #
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Masks/T4.png)
+
+The power of the Tribesman is slowly turning into the dark side.
 ### Mask of Darkness
-effects while beast time:
-MP Cost:
+
+**effects while beast time:**
+
+**+7 Attack**
+
+**+7 Dexterity**
+
+**+5 Speed**
+
+**MP Cost: 105**
 #
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Masks/T5.png)
+
+Not long until the Tribesman has fulfilled its mission in this world.
 ### Demons' Mask
-effects while beast time:
-MP Cost:
+
+**effects while beast time:**
+
+**+5 Attack**
+
+**+8 Dexterity**
+
+**+10 Speed**
+
+**MP Cost: 110**
 #
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Masks/T6.png)
+
+With the power of this mask, there is no one that can stand in the path of the Tribesman.
 ### Mask of the Gods
 
+**effects while beast time:**
+
+**+10 Attack**
+
+**+11 Dexterity**
+
+**+10 Speed**
+
+**MP Cost: 120**
 #
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Masks/1.png)
 ### Mask of Demons
