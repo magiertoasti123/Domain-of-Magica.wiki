@@ -95,74 +95,76 @@ With the power of this mask, there is no one that can stand in the path of the T
 +10 Speed
 * MP Cost: 120
 
+#
+#
 
+## **Mask of Demons**
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Masks/1.png)
-### Mask of Demons
 
-**Tier: LG**
+* Tier: **LG**
 
-**effects while beast time:**
+* **On Use:**
+* MP Cost:
 
-**MP Cost: **
 
-#
+## **Mask of Royalty**
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Masks/2.png)
-### Mask of Royalty
-**Tier: LG**
 
-**effects while beast time:**
+* Tier: **LG**
 
-**MP Cost: **
+* **On Use:**
+* MP Cost:
 
-#
+
+## **Hunter's Mask**
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Masks/3.png)
-### Hunter's Mask
-**Tier: Untiered**
 
-**effects while beast time:**
+* Tier: **Untiered**
 
-**MP Cost: **
+* **On Use:**
+* MP Cost:
 
-#
+
+## **Burning Wood mask**
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Masks/4.png)
-### Burning Wood mask
-**Tier: Untiered**
 
-**effects while beast time:**
+* Tier: **Untiered**
 
-**MP Cost: **
+* **On Use:**
+* MP Cost:
 
-#
+
+## **Mask of Oryx**
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Masks/5.png)
-### Mask of Oryx
-**Tier: LG**
 
-**effects while beast time:**
+* Tier: **LG**
 
-**MP Cost: **
+* **On Use:**
+* MP Cost:
 
-#
+
+## **Ghost's Mask**
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Masks/6.png)
-### Ghost's Mask
-**Tier: Untiered**
 
-**effects while beast time:**
+* Tier: **Untiered**
 
-**MP Cost: **
-#
+* **On Use:**
+* MP Cost:
+
+
+## **Puppet Mask**
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Masks/7.png)
-### Puppet Mask
-**Tier: LG**
 
-**effects while beast time:**
+* Tier: **LG**
 
-**MP Cost: **
+* **On Use:**
+* MP Cost:
 
-#
+
+## **Mask of Shadows**
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Masks/8.png)
-### Mask of Shadows
-**Tier: Untiered**
 
-**effects while beast time:**
+* Tier: **Untiered**
 
-**MP Cost: **
+* **On Use:**
+* MP Cost:
