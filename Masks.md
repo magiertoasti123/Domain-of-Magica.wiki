@@ -155,7 +155,8 @@ With the power of this mask, there is no one that can stand in the path of the T
 ## **Puppet Mask**
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Masks/7.png)
 
-* Tier: **LG**
+* Tier: 
+![Status: **LG# **](http://placehold.it/25x25/FFFFFF/FF0000.png&text=LG) 
 
 * **On Use:**
 * MP Cost:
