@@ -1,4 +1,4 @@
-# 
+### The Tribesman 
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Classes/tribesman_outlined.png)
 
 **The Tribesman is one of the oldest species in the realm, they guard it killing enemies with the powers of their masks.**
@@ -28,3 +28,7 @@ Tribesman is one of the 15 player classes.
  | HP | 100      |    670 |
  | MP      | 100 | 252|
 #
+
+# Beast
+For thousands of years, the Tribesman has transformed himself into an beast
+
