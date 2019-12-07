@@ -30,5 +30,6 @@ Tribesman is one of the 15 player classes.
 #
 
 # Beast
-For thousands of years, the Tribesman has transformed himself into an beast
+**For thousands of years, the Tribesman has transformed himself into an beast**
 
+![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Masks/Beast/Beast.png)
