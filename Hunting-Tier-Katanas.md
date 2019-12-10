@@ -1,4 +1,4 @@
-## Range Swords
+## Range Katanas
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Dark%20Market/Hunting%20Tiers/Katanas/5.png)
 
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Dark%20Market/Hunting%20Tiers/Katanas/6.png)
@@ -8,7 +8,7 @@
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Dark%20Market/Hunting%20Tiers/Katanas/8.png)
 
 
-## DPS Swords
+## DPS Katanas
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Dark%20Market/Hunting%20Tiers/Katanas/1.png)
 
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Dark%20Market/Hunting%20Tiers/Katanas/2.png)
