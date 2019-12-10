@@ -1,1 +1,8 @@
-123
+
+### **Weapons:**
+[![Equipment](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Weapons/Bow.png)](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Hunting-Tier-Staves) 
+[![Equipment](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Weapons/Dagger.png)](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Hunting-Tier-Wands) 
+[![Equipment](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Weapons/Sword.png)](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Hunting-Tier-Bows)
+[![Equipment](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Weapons/Wand.png)](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Hunting-Tier-Daggers)
+[![Equipment](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Weapons/Staff.png)](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Hunting-Tier-Swords)
+[![Equipment](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Weapons/Katana.png)](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Hunting-Tier-Katanas) 
