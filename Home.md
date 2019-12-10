@@ -10,6 +10,8 @@ Domain-of-Magica is a massively co-op action RPG that drops you into the thick o
 
 [![MARKET](https://github.com/magiertoasti123/DatabaseDom/blob/master/Market/Merchant_Dood.gif)](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Market) 
 
+**[Forge](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Forge)**
+
 **New Class:**
 
 [![CLASS](https://github.com/magiertoasti123/DatabaseDom/blob/master/Classes/tribesman_outlined.png)](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Tribesman) 
