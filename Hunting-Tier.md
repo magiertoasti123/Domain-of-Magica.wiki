@@ -1,4 +1,7 @@
+![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Dark%20Market/npc.png) psssssssssssssst Good evening Sir,
+you look like you need some help to find the right Item to buy with you Souls.
 
+#
 ### **Weapons:**
 [![Equipment](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Weapons/Bow.png)](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Hunting-Tier-Staves) 
 [![Equipment](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Weapons/Dagger.png)](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Hunting-Tier-Wands) 
