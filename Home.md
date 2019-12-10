@@ -8,8 +8,7 @@ Domain-of-Magica is a massively co-op action RPG that drops you into the thick o
 
 **New Content:**
 
-![](https://github.com/magiertoasti123/DatabaseDom/blob/master/consumables/Unlockers/Char%20Slot%20Unlocker.png)
-![](https://github.com/magiertoasti123/DatabaseDom/blob/master/consumables/Unlockers/Vault%20Chest%20Unlocker.png)
+[![MARKET](https://github.com/magiertoasti123/DatabaseDom/blob/master/Market/Merchant_Dood.gif)](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Market) 
 
 **New Class:**
 
