@@ -19,7 +19,7 @@ Tribesman is one of the 15 player classes.
 
  | Stats        | Base           | Max  |
  | ------------- |:-------------:| -----:|
- | ATK      | 10 | 600 |
+ | ATK      | 10 | 60 |
  | DEF      | 0      |   25 |
  | VIT      | 10      |    55|
  | WIS      | 10 | 55|
