@@ -20,6 +20,8 @@ There is plenty of loot to collect in the Realm, and plenty of monsters to take 
 
 If the item has “UT” in that column, then it is an untiered item that is only dropped by certain foes and not found in groups among the tiers. The item with “LG” in that column indicates that the item is Legendary, that means this item is extremely rare and gives special effects. 
 
+**[Hunting Tier](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Hunting-Tier)**
+
 Certain monsters have “tier group drops”, where one random item of that tier has a chance to drop. Several drop locations for these grouped drops are listed on the below main categories’ pages. Additional drop locations can be found in the specific item’s page.
 
 For a list of attributes given to certain weapons/abilities go to Weapon Attributes
