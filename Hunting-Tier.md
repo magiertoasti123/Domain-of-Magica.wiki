@@ -6,3 +6,11 @@
 [![Equipment](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Weapons/Wand.png)](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Hunting-Tier-Daggers)
 [![Equipment](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Weapons/Staff.png)](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Hunting-Tier-Swords)
 [![Equipment](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Weapons/Katana.png)](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Hunting-Tier-Katanas) 
+
+### **Armor:**
+[![Equipment](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Armor/armor.png)](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Hunting-Tier-Heavy-Armors) 
+[![Equipment](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Armor/robe.png)](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Hunting-Tier-Robes) 
+[![Equipment](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Armor/leather.png)](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Hunting-Tier-Leather-Armors) 
+
+### **Rings:**
+[![Equipment](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Ring/7KtOuJW.png)](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Hunting-Tier-Rings-and-Amulets) 
