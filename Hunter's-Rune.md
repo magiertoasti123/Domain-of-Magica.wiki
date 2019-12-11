@@ -7,4 +7,5 @@ A very odd looking rune that has got some writings on it, this rune seems to be 
 * **Special-feature:** multiple use
 * **Located:** in Market for 25 Souls
 * **Drops:** none
-
+#
+This rune can be used to [Forge](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Forge)
