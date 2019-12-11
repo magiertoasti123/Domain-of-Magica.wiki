@@ -2,7 +2,7 @@
 
 Hey Sir you look like you need some help with forging, I will explain it to you.
 
-First you need to buy a [Hunter's Rune](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Hunter's-Rune) you can buy it in the [Dark Market](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Dark-Market)for **25** Souls.
+First you need to buy a [Hunter's Rune](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Hunter's-Rune) you can buy it in the [Dark Market](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Dark-Market) for **25** Souls.
 It is an Item that may looks very odd and just has some writings on it but combined with you Farmed Soul Points you can forge powerful Weapons.
 # 
 `Smith Pic`
