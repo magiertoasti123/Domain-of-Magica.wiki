@@ -17,7 +17,7 @@ Now i will tell you how the anvil works.
 
 In Slot **1** you put you **[Hunting Tier Item](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Hunting-Tier)**
 
-In Slot **2** you will put the [Hunter's Rune](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Hunter's-Rune)
+In Slot **2** you will put the **[Hunter's Rune](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Hunter's-Rune)**
 
 After clicking the **Forge** Button you item will appear in the **3th** Slot
 
