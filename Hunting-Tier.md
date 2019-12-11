@@ -1,6 +1,9 @@
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Dark%20Market/npc.png) psssssssssssssst Good evening Sir,
 you look like you need some help to find the right Item to buy with you Souls.
 
+
+
+
 #
 ### **Weapons:**
 [![Equipment](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Weapons/Bow.png)](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Hunting-Tier-Staves) 
@@ -17,3 +20,10 @@ you look like you need some help to find the right Item to buy with you Souls.
 
 ### **Rings:**
 [![Equipment](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Ring/7KtOuJW.png)](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Hunting-Tier-Rings-and-Amulets) 
+
+#
+
+![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Dark%20Market/npc.png) 
+Hey again, I think you found the right item now you may want to know what you can do with it.
+
+**[Forge](https://github.com/magiertoasti123/Domain-of-Magica/wiki/Forge)**
