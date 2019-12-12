@@ -34,4 +34,4 @@ Tribesman is one of the 15 player classes.
 
 ![](https://github.com/magiertoasti123/DatabaseDom/blob/master/Equipment%20Shapes/Masks/Beast/Beast.png)
 
-**When the tribesmen becomes a Beast he has a gets a Stat Boost.**
+**When the tribesmen becomes a Beast he gets a Stat Boost.**
